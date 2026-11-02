@@ -45,11 +45,11 @@
 
 Author: <Gülnisa Koçu>
 
-My partner is <Mahmoud Gaber,Asmin Metin,Sam Beza>, [portfolio link](https://github.com/Gaber259/Portifolio.git)
+My partner is <Asmin Metin>, https://github.com/asminmetin/databases-portfolio
 
-In my team for the final project, I also had the following members:
-- <replace these pointy brackets with their full name>, [portfolio link](https://github.com/partner/iot-portfolio)
-- <replace these pointy brackets with their full name>, [portfolio link](https://github.com/partner/iot-portfolio)
+In my team for the final project, I also had the following members: Asmin Metin
+
+
 
 Our team final project repository is [here](https://github.com/somewhere/final-iot-project)
 
