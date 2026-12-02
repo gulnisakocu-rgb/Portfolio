@@ -1,0 +1,23 @@
+SQLite Version
+3.43.2
+BEFORE INDEX - Query 1
+QUERY PLAN
+`--SCAN maint_job
+BEFORE INDEX - Query 2
+QUERY PLAN
+`--SCAN machine
+BEFORE INDEX - Query 3
+QUERY PLAN
+`--SCAN maint_job
+AFTER INDEX - Query 1
+QUERY PLAN
+`--SEARCH maint_job USING INDEX ix_job_tech (technician=?)
+AFTER INDEX - Query 2
+QUERY PLAN
+`--SCAN machine
+AFTER INDEX - Query 3
+QUERY PLAN
+`--SCAN maint_job
+NEGATIVE RESULT - Function-wrapped column
+QUERY PLAN
+`--SCAN maint_job

@@ -1,0 +1,38 @@
+1. Original GROUP BY Query
+QUERY PLAN
+|--SCAN o
+|--SEARCH c USING INTEGER PRIMARY KEY (rowid=?)
+|--USE TEMP B-TREE FOR GROUP BY
+`--USE TEMP B-TREE FOR ORDER BY
+2. Correlated Subquery
+QUERY PLAN
+|--SCAN c
+|--CORRELATED SCALAR SUBQUERY 2
+|  `--SCAN o
+|--CORRELATED SCALAR SUBQUERY 1
+|  `--SCAN o
+`--USE TEMP B-TREE FOR ORDER BY
+3. Window Function
+QUERY PLAN
+|--CO-ROUTINE (subquery-2)
+|  |--CO-ROUTINE (subquery-3)
+|  |  |--SCAN o
+|  |  |--SEARCH c USING INTEGER PRIMARY KEY (rowid=?)
+|  |  `--USE TEMP B-TREE FOR ORDER BY
+|  `--SCAN (subquery-3)
+|--SCAN (subquery-2)
+|--USE TEMP B-TREE FOR DISTINCT
+`--USE TEMP B-TREE FOR ORDER BY
+4. Window Function Results (Sample)
+customer_id  name         late_orders
+-----------  -----------  -----------
+1            Customer 1   30         
+6            Customer 6   30         
+11           Customer 11  30         
+16           Customer 16  30         
+21           Customer 21  30         
+26           Customer 26  30         
+31           Customer 31  30         
+36           Customer 36  30         
+41           Customer 41  30         
+46           Customer 46  30         

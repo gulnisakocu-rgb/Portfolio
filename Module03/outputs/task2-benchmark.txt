@@ -1,0 +1,80 @@
+SQLite version: 3.49.1
+
+Dashboard: baseline
+SCAN ol
+SEARCH o USING INTEGER PRIMARY KEY (rowid=?)
+SEARCH c USING INTEGER PRIMARY KEY (rowid=?)
+SEARCH p USING INTEGER PRIMARY KEY (rowid=?)
+USE TEMP B-TREE FOR GROUP BY
+USE TEMP B-TREE FOR count(DISTINCT)
+USE TEMP B-TREE FOR ORDER BY
+Runs (ms/query): 78.0140, 76.9855, 77.0416
+Median: 77.0416 ms/query; rows: 4
+
+Single day: baseline
+SCAN o
+SEARCH c USING INTEGER PRIMARY KEY (rowid=?)
+Runs (ms/query): 1.6449, 1.6754, 1.6560
+Median: 1.6560 ms/query; rows: 111
+
+Dashboard: added ix_orders_ordered_on
+SCAN ol
+SEARCH o USING INTEGER PRIMARY KEY (rowid=?)
+SEARCH c USING INTEGER PRIMARY KEY (rowid=?)
+SEARCH p USING INTEGER PRIMARY KEY (rowid=?)
+USE TEMP B-TREE FOR GROUP BY
+USE TEMP B-TREE FOR count(DISTINCT)
+USE TEMP B-TREE FOR ORDER BY
+Runs (ms/query): 74.3895, 74.2263, 107.4420
+Median: 74.3895 ms/query; rows: 4
+Plan changed: no
+Time change vs previous: -3.44%
+
+Single day: indexed
+SEARCH o USING INDEX ix_orders_ordered_on (ordered_on=?)
+SEARCH c USING INTEGER PRIMARY KEY (rowid=?)
+Runs (ms/query): 0.2489, 0.1103, 0.1030
+Median: 0.1103 ms/query; rows: 111
+Single-day speedup: 15.02x
+
+Dashboard: added ix_orderline_order
+SEARCH o USING INDEX ix_orders_ordered_on (ordered_on>? AND ordered_on<?)
+SEARCH c USING INTEGER PRIMARY KEY (rowid=?)
+SEARCH ol USING INDEX ix_orderline_order (order_id=?)
+SEARCH p USING INTEGER PRIMARY KEY (rowid=?)
+USE TEMP B-TREE FOR GROUP BY
+USE TEMP B-TREE FOR count(DISTINCT)
+USE TEMP B-TREE FOR ORDER BY
+Runs (ms/query): 253.0903, 257.2337, 246.2097
+Median: 253.0903 ms/query; rows: 4
+Plan changed: yes
+Time change vs previous: +240.22%
+
+Dashboard: added ix_orderline_product
+SEARCH o USING INDEX ix_orders_ordered_on (ordered_on>? AND ordered_on<?)
+SEARCH c USING INTEGER PRIMARY KEY (rowid=?)
+SEARCH ol USING INDEX ix_orderline_order (order_id=?)
+SEARCH p USING INTEGER PRIMARY KEY (rowid=?)
+USE TEMP B-TREE FOR GROUP BY
+USE TEMP B-TREE FOR count(DISTINCT)
+USE TEMP B-TREE FOR ORDER BY
+Runs (ms/query): 272.0425, 346.0710, 457.7693
+Median: 346.0710 ms/query; rows: 4
+Plan changed: no
+Time change vs previous: +36.74%
+
+Product filter
+SEARCH order_line USING INDEX ix_orderline_product (product_id=?)
+Runs (ms/query): 1.2673, 0.7888, 0.7292
+Median: 0.7888 ms/query; rows: 480
+
+Function-wrapped date
+SCAN orders
+Runs (ms/query): 4.4140, 3.9299, 4.3553
+Median: 4.3553 ms/query; rows: 111
+
+Dashboard summary (cumulative indexes)
+Baseline: 77.0416 ms; plan changed: —
+ix_orders_ordered_on: 74.3895 ms; plan changed: no
+ix_orderline_order: 253.0903 ms; plan changed: yes
+ix_orderline_product: 346.0710 ms; plan changed: no

@@ -1,0 +1,6 @@
+GROUP BY rows: 400
+Correlated subquery rows: 400
+Window function rows: 400
+GROUP BY == Correlated: True
+GROUP BY == Window: True
+Total late orders: 12000

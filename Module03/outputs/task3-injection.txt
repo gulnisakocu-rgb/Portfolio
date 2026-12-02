@@ -1,0 +1,8 @@
+TASK 3 - SQL INJECTION DEMO
+Normal input: [(1, 'Customer 1')]
+Apostrophe error: near "Connor": syntax error
+Injection payload: ' OR '1'='1
+Vulnerable query rows: 2000
+First three rows: [(1, 'Customer 1'), (2, 'Customer 2'), (3, 'Customer 3')]
+Safe query result: []
+Safe apostrophe input: []
