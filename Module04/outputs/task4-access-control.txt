@@ -1,0 +1,15 @@
+FILE PERMISSIONS
+-r--r--r--@ 1 ozkanguner  staff  28672 Dec  6 18:32 Module04/edge.db
+READ-ONLY SELECT
+4
+READ-ONLY DELETE TEST
+Error: stepping, attempt to write a readonly database (8)
+RESTORE WRITE ACCESS
+-rw-r--r--@ 1 ozkanguner  staff  28672 Dec  6 18:32 Module04/edge.db
+FINAL ROW COUNT
+4
+MACHINE HEALTH VIEW
+machine_id  metric   peak  n
+----------  -------  ----  -
+cnc-01      temp_c   43.0  3
+cnc-01      vib_rms  2.5   1

@@ -1,26 +1,64 @@
-# Module 2
+# Module 02 – Entity-Relationship Modelling
 
-We are going to show here notes for Task 1, 2, 3, 4, and 5 to prove
+## Overview
 
-## Task ...
+This module focuses on relational database design,
+ER modelling, cardinalities, normalization and
+referential integrity.
 
-This task was executed by myself.
+## Task A – Research and Legacy Schema Analysis
 
-## Task ...
+I studied the following concepts:
 
-This task was executed by my partner. The implementation was about ... 
-It is [here](https://github.com/partner/iot-portfolio/Module02/Readme.md#task-2).
+- Entities, attributes and relationships
+- Crow's Foot notation
+- Enhanced ER models
+- Natural and surrogate keys
+- First Normal Form (1NF)
+- Foreign key constraints
 
-## Reflection 2
-[Reflection 2](/Reflections/ref02.md)
+I analysed a legacy maintenance database and
+investigated duplicate records, orphan records
+and normalization problems.
 
-## Task ...
+The detailed research, LLM prompts, verification
+queries and references are documented in the study log.
 
-...
+[Study Log – Task A](study-log.md#task-a)
 
-If the module is longer than 1 week, you might have several reflections within it. If not, delete this and the following.
+## Task B – ER Modelling
 
-## Reflection 3
-[Reflection 3](/Reflections/ref03.md)
+I prepared four ER sketches to demonstrate
+different database relationships.
 
+### One-to-One: Machine and Nameplate
 
+![One-to-One](diagram1.png)
+
+### One-to-Many: Machine and Sensor
+
+![One-to-Many](diagram2.png)
+
+### Many-to-Many: Work Order and Part
+
+![Many-to-Many](diagram3.png)
+
+### Maintenance Job, Machine and Technician
+
+![Maintenance Job](diagram4.png)
+
+## SQL Implementation and Evidence
+
+- [Legacy Database Setup](setup_legacy.sql)
+- [SQL Proof](task-b-proof.sql)
+- [SQL Test Results](outputs/task-b-proof.txt)
+- [Complete Study Log](study-log.md)
+
+## Pod Discussion
+
+I could not attend the module's class.
+Therefore, the pod discussion was not completed.
+
+## Reflection
+
+[Reflection 02](../Reflections/ref02.md)

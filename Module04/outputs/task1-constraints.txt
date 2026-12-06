@@ -1,0 +1,34 @@
+
+-- Valid data
+INSERT INTO sensor VALUES
+(1,'cnc-01','temp_c','degC'),
+(2,'cnc-01','vib_rms','mm/s');
+
+INSERT INTO reading(sensor_id,ts,value,interval_s)
+VALUES (1,'2026-03-01 08:00:00',41.5,1);
+
+-- Domain integrity
+Runtime error near line 15: CHECK constraint failed: value >= -273.15 AND value <= 5000 (19)
+INSERT INTO reading(sensor_id,ts,value,interval_s)
+VALUES (1,'2026-03-01 08:00:01',9000,1);
+
+-- STRICT typing
+Runtime error near line 19: cannot store TEXT value in REAL column reading.value (19)
+INSERT INTO reading(sensor_id,ts,value,interval_s)
+VALUES (1,'2026-03-01 08:00:02','hot',1);
+
+-- Referential integrity
+Runtime error near line 23: FOREIGN KEY constraint failed (19)
+INSERT INTO reading(sensor_id,ts,value,interval_s)
+VALUES (99,'2026-03-01 08:00:03',40,1);
+
+-- Entity integrity
+Runtime error near line 27: UNIQUE constraint failed: sensor.machine_id, sensor.metric (19)
+INSERT INTO sensor VALUES
+(3,'cnc-01','temp_c','degC');
+
+-- Generated column verification
+SELECT * FROM reading;
+reading_id  sensor_id  ts                   value  interval_s  energy_j
+----------  ---------  -------------------  -----  ----------  --------
+1           1          2026-03-01 08:00:00  41.5   1           41.5    

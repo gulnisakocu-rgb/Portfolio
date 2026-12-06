@@ -1,0 +1,24 @@
+1. Unconstrained Table
+sensor_id  metric  value 
+---------  ------  ------
+1          temp_c  9000.0
+1          temp_c  hot   
+2          bogus   -500.0
+2. Constrained Table
+Test 1 - Impossible temperature
+Runtime error near line 24: CHECK constraint failed: value BETWEEN -273.15 AND 5000 (19)
+Test 2 - Invalid data type
+Runtime error near line 27: cannot store TEXT value in REAL column t_strict.value (19)
+Test 3 - Invalid metric
+Runtime error near line 30: CHECK constraint failed: metric IN ('temp_c','vib_rms','spindle_load') (19)
+Test 4 - Valid reading
+Test 5 - Duplicate primary key
+Runtime error near line 36: UNIQUE constraint failed: t_strict.sensor_id (19)
+Test 6 - NULL value
+Test 7 - Plausible but potentially wrong value
+Final Results
+sensor_id  metric  value
+---------  ------  -----
+1          temp_c  41.5 
+3          temp_c       
+4          temp_c  45.0 

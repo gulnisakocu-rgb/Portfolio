@@ -1,0 +1,6 @@
+FIRST RUN
+Processed readings: 3
+Total database rows: 4
+SECOND RUN
+Processed readings: 3
+Total database rows: 4

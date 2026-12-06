@@ -1,0 +1,17 @@
+AFTER INSERT - READING
+reading_id  sensor_id  ts                   value  interval_s  energy_j
+----------  ---------  -------------------  -----  ----------  --------
+5           2          2026-03-01 11:00:00  3.5    1           3.5     
+AFTER INSERT - ALARM
+alarm_id  sensor_id  ts                   value  reason                 
+--------  ---------  -------------------  -----  -----------------------
+1         2          2026-03-01 11:00:00  3.5    vibration over 2.0 mm/s
+BEFORE INSERT - READING
+reading_id  sensor_id  ts                   value  interval_s  energy_j
+----------  ---------  -------------------  -----  ----------  --------
+5           2          2026-03-01 11:00:00  3.5    1           3.5     
+BEFORE INSERT - ALARM
+alarm_id  sensor_id  ts                   value  reason                 
+--------  ---------  -------------------  -----  -----------------------
+1         2          2026-03-01 11:00:00  3.5    vibration over 2.0 mm/s
+2         2          2026-03-01 11:00:00  4.5    vibration over 2.0 mm/s

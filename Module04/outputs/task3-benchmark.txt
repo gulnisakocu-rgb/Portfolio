@@ -1,0 +1,4 @@
+Records: 10000
+Without triggers: 10.539 ms
+With triggers: 26.418 ms
+Overhead: 150.68 %
