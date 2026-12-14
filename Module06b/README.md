@@ -1,0 +1,50 @@
+# Module 6b — Polyglot Persistence
+
+## Overview
+
+This module compares storage approaches for operational,
+analytical, semi-structured and key-value workloads.
+
+## Task 1 — Local vs Remote
+
+A shared PostgreSQL database was used to explore centralized
+access and concurrent updates.
+
+The machine counter reached 23. This confirms that updates
+were recorded, but does not independently prove correct
+concurrent transaction isolation.
+
+## Task 2 — JSON and Key-Value
+
+### JSON
+
+The JSON experiment is implemented in `json_bench.py`.
+
+The expression index produced:
+
+- Indexed query: SEARCH device USING INDEX ix_device_vendor
+- Different expression: SCAN device
+
+The second query could not use the index because its
+expression did not match the indexed expression.
+
+### Key-Value
+
+The benchmark is implemented in `kv_compare.py`.
+
+Measured results are saved in `outputs/kv-results.txt`.
+
+SQLite is a practical choice for dashboard sessions when
+transaction guarantees and additional SQL queries are useful.
+
+## Task 3 — Decision
+
+See `decision-record.md`.
+
+## Project Preparation
+
+See `project-ticket.md`.
+
+## Reflection
+
+See `../Reflections/ref06b.md`.

@@ -18,3 +18,7 @@ Module06a/*.db
 Module06a/*.csv
 Module06a/*.parquet
 Module03_Task1.zip
+
+# Module 6b generated databases
+Module06b/sessions*
+Module06b/polyglot.db
