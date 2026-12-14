@@ -12,3 +12,8 @@ telemetry.csv
 
 # OS clutter
 .DS_Store
+
+# Module 06a generated datasets
+Module06a/*.db
+Module06a/*.csv
+Module06a/*.parquet
