@@ -1,0 +1,20 @@
+test          
+--------------
+UPDATE ANOMALY
+job_id  machine_id  site       part_no
+------  ----------  ---------  -------
+1       cnc-01      Bielefeld  P-0001 
+1       cnc-01      Gütersloh  P-0002 
+3       cnc-01      Gütersloh  P-0003 
+test          
+--------------
+INSERT ANOMALY
+job_id  machine_id  site  technician  part_no  part_price
+------  ----------  ----  ----------  -------  ----------
+                                      P-0099   12.5      
+test          
+--------------
+DELETE ANOMALY
+remaining_part_records
+----------------------
+0                     

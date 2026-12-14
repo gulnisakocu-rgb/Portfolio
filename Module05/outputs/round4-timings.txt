@@ -1,0 +1,10 @@
+
+MODULE 05 — ROUND 4 BENCHMARK
+
+Normalized median:   63.621 ms
+Denormalized median: 47.297 ms
+
+Speed ratio (A/B):   1.35x
+
+Result rows:         350
+Data consistency:    PASS

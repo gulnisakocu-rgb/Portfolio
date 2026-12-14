@@ -1,0 +1,9 @@
+flat_rows  normalized_rows
+---------  ---------------
+200000     200000         
+table_name  rows  
+----------  ------
+machine     50    
+part        10    
+job         20000 
+job_part    200000

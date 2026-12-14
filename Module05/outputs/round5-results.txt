@@ -1,0 +1,25 @@
+test                    
+------------------------
+NORMALIZED BEFORE UPDATE
+rows_to_update
+--------------
+1             
+test                      
+--------------------------
+DENORMALIZED BEFORE UPDATE
+rows_to_update
+--------------
+4000          
+normalized_rows_changed
+-----------------------
+1                      
+denormalized_rows_changed
+-------------------------
+4000                     
+design        storage_kb
+------------  ----------
+Normalized    3992.0    
+Denormalized  10832.0   
+QUERY PLAN
+|--SCAN report_jobpart
+`--USE TEMP B-TREE FOR GROUP BY
