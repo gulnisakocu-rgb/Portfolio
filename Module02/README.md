@@ -1,5 +1,13 @@
 # Module 02 – Entity-Relationship Modelling
 
+## Learning Goals
+
+- Analyze legacy databases and identify data quality problems.
+- Understand data contracts and relational schemas.
+- Identify primary keys and relationships between tables.
+- Transform inconsistent data into a structured database.
+
+
 ## Overview
 
 This module focuses on relational database design,

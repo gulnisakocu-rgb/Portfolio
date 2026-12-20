@@ -1,5 +1,14 @@
 # Module 05 — Normalization vs. Denormalization
 
+## Learning Goals
+
+- Identify functional dependencies and candidate keys.
+- Understand normalization from 1NF to 3NF.
+- Demonstrate insertion, update and deletion anomalies.
+- Compare normalized and denormalized database designs.
+- Measure query performance, storage and update costs.
+
+
 ## Coursework
 - [Functional dependencies and ER models](normalization-notes.md)
 - [SQL anomalies](round2-anomalies.sql)

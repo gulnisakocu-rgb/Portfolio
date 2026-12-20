@@ -1,5 +1,13 @@
 # Module 1
 
+## Learning Goals
+
+- Understand relational databases and local-first architecture.
+- Create and query a SQLite database.
+- Store and analyze machine sensor readings.
+- Practice fundamental SQL statements.
+
+
 > Learning Goals
 
 By the end of this module, you can:

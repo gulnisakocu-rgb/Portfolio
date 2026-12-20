@@ -1,5 +1,15 @@
 # Module 03 – LLM-Assisted SQL & Query Profiling
 
+## Learning Goals
+
+- Write complex SQL queries using joins and aggregation.
+- Analyze query execution with EXPLAIN QUERY PLAN.
+- Measure the performance impact of indexes.
+- Verify AI-generated SQL for correctness.
+- Prevent SQL injection using parameterized queries.
+- Express SQL queries using relational algebra.
+
+
 ## Overview
 
 This module focuses on SQL query generation,

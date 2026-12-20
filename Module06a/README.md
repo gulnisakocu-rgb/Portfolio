@@ -1,5 +1,15 @@
 # Module 06a — DuckDB
 
+## Learning Goals
+
+- Understand column-oriented analytical databases.
+- Convert SQLite data into Parquet files.
+- Compare SQLite and DuckDB using reproducible benchmarks.
+- Analyze execution plans with EXPLAIN ANALYZE.
+- Understand the differences between OLTP and OLAP.
+- Evaluate data consistency and refresh strategies.
+
+
 ## Coursework
 - [Data preparation](prepare.py)
 - [Parquet conversion](to_parquet.py)

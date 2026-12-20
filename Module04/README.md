@@ -1,5 +1,14 @@
 # Module 04 - Database Operations and Security
 
+## Learning Goals
+
+- Maintain data integrity using database constraints.
+- Implement and test database triggers.
+- Apply primary keys, foreign keys and CHECK constraints.
+- Implement reproducible and idempotent CSV ingestion.
+- Understand transactions and UPSERT operations.
+
+
 ## Overview
 
 This module focuses on reliable database

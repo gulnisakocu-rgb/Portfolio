@@ -1,5 +1,15 @@
 # Module 6b — Polyglot Persistence
 
+## Learning Goals
+
+- Store and query semi-structured JSON data in SQLite.
+- Understand expression indexes and query performance.
+- Compare relational and key-value storage.
+- Understand ACID, BASE and the CAP theorem.
+- Investigate concurrent database access.
+- Select appropriate database technologies for different workloads.
+
+
 ## Overview
 
 This module compares storage approaches for operational,
