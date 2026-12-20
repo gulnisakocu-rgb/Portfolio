@@ -48,3 +48,15 @@ See `project-ticket.md`.
 ## Reflection
 
 See `../Reflections/ref06b.md`.
+
+
+## Additional evidence
+
+
+- [JSON benchmark](json_bench.py)
+- [JSON results](outputs/json-results.txt)
+- [Concurrency test](concurrency.py)
+- [Concurrency results](outputs/concurrency-results.txt)
+
+The local two-writer experiment returned a database lock
+and a final counter of 2 after retry.

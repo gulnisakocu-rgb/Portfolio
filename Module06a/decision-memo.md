@@ -17,3 +17,15 @@ Therefore, individual inserts, updates, and point lookups should remain in SQLit
 I recommend refreshing the Parquet file automatically every night after the operational shift and validating the row count and total cost against SQLite to detect inconsistencies.
 
 If the analytical copy becomes outdated, management reports may exclude recent maintenance activities and costs, so the system should monitor refresh failures and display the last successful update time.
+
+
+## Updated benchmark
+
+
+The previous monthly benchmark contained a SQL dialect error.
+The corrected comparison supersedes the earlier monthly results.
+
+Dashboard speed ratio: 172.66x.
+Monthly report: SQLite 1415.94 ms, DuckDB 20.29 ms.
+
+[Verified experimental results](outputs/race-verified.txt)

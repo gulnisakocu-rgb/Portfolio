@@ -1,0 +1,18 @@
+Result equality: PASS
+
+MODULE 06a — TASK 3
+Query: Dashboard
+SQLite median: 1282.48 ms
+DuckDB median: 7.43 ms
+Speed ratio: 172.66 x
+SQLite range: 1278.09 - 1301.57 ms
+DuckDB range: 6.91 - 8.27 ms
+Result equality: PASS
+
+MODULE 06a — TASK 3
+Query: Monthly
+SQLite median: 1415.94 ms
+DuckDB median: 20.29 ms
+Speed ratio: 69.78 x
+SQLite range: 1413.68 - 1427.64 ms
+DuckDB range: 19.16 - 21.42 ms

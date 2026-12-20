@@ -53,3 +53,15 @@ stored in the outputs directory.
 
 [Reflection 04](../Reflections/ref04.md)
 
+
+
+## CSV ingestion verification
+
+
+- [CSV data](readings.csv)
+- [Python implementation](ingest_csv.py)
+- [Output](outputs/csv-results.txt)
+
+First run: 3 rows.
+Second run: 3 rows.
+Idempotency verification: PASS.

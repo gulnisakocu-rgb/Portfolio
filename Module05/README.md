@@ -1,0 +1,20 @@
+# Module 05 — Normalization vs. Denormalization
+
+## Coursework
+- [Functional dependencies and ER models](normalization-notes.md)
+- [SQL anomalies](round2-anomalies.sql)
+- [Database setup](round3-build.sql)
+- [Benchmark](round4-timings.py)
+- [Storage and update costs](round5-cost.sql)
+- [Recommendation](recommendation-memo.md)
+- [Results](outputs/)
+- [Reflection](../Reflections/ref05.md)
+
+
+## Repeated benchmark
+
+
+- [With index](outputs/benchmark-indexed.txt)
+- [Without index](outputs/benchmark-no-index.txt)
+
+The repeated benchmark uses an isolated database copy.

@@ -1,0 +1,4 @@
+Writer A holds the transaction.
+Writer B: database is locked
+Final counter: 2
+Concurrency test: PASS

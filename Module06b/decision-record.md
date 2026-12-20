@@ -34,3 +34,20 @@ but the final value alone does not prove that no race occurred.
 
 Pending peer discussion. Record the challenged decision,
 any changed row, and the reason after the defence.
+
+
+## Measured session-state evidence
+
+
+| Operation | Shelve | SQLite |
+|---|---:|---:|
+| Set | 0.891 s | 0.022 s |
+| Get | 0.069 s | 0.097 s |
+
+[Original measurements](outputs/kv-results.txt)
+
+SQLite supports transactional updates and SQL queries
+across sessions. The write comparison is affected by
+different batching mechanisms.
+
+[Local concurrency evidence](outputs/concurrency-results.txt)

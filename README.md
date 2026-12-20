@@ -1,43 +1,35 @@
-# Personal Portfolio for the IoT/MCU class at HSBI
+# Databases Portfolio — HSBI
 
-<<<<<<< HEAD
+**Author:** Gülnisa Koçu
 
-Author: <Gülnisa Koçu>
+**Degree:** Industrial Engineering
 
-My partner is <Asmin Metin>, https://github.com/asminmetin/databases-portfolio
+**Course Partner:** [Asmin Metin](https://github.com/asminmetin/databases-portfolio)
 
-In my team for the final project, I also had the following members: Asmin Metin
+## Coursework
 
+| Module | Documentation | Reflection |
+|---|---|---|
+| Introduction and Local-First | [Module 01](Module01/README.md) | [Reflection](Reflections/ref01.md) |
+| Data Contracts and Legacy Schemas | [Module 02](Module02/README.md) | [Reflection](Reflections/ref02.md) |
+| LLM-Assisted SQL | [Module 03](Module03/README.md) | [Reflection](Reflections/ref03.md) |
+| Integrity, Constraints and Triggers | [Module 04](Module04/README.md) | [Reflection](Reflections/ref04.md) |
+| Normalization vs. Denormalization | [Module 05](Module05/README.md) | [Reflection](Reflections/ref05.md) |
+| DuckDB Analytical Engine | [Module 06a](Module06a/README.md) | [Reflection](Reflections/ref06a.md) |
+| Polyglot Persistence | [Module 06b](Module06b/README.md) | [Reflection](Reflections/ref06b.md) |
 
-=======
-Author: Gulnisa Kocu
+## Final Project — UGUISU
 
-My partner is Asmin Metin, [portfolio link] https://github.com/asminmetin/databases-portfolio
-In my team for the final project, I also had the following members:
-- <replace these pointy brackets with their full name>, [portfolio link](https://github.com/partner/iot-portfolio)
-- <replace these pointy brackets with their full name>, [portfolio link](https://github.com/partner/iot-portfolio)
->>>>>>> 21b7b42ea359251eea95a07bc137d1c201d48ed9
+[Live Dashboard](https://uguisu-dashboard.muhammadajak27.workers.dev)
 
-Our team final project repository is [here](https://github.com/somewhere/final-iot-project)
-
-My personal profile and expectations, you can find [here](Module01/README.md#task-personal-profile).
-
-## Table of Contents
-
-- [Module 1: IoT Introduction](Module01/README.md), 
-  [Reflection 1](Reflections/ref01.md)
-- [Module 2: Hardware and Basic Electronics](Module02/README.md),
-  [Reflection 2](Reflections/ref02.md)
-- ...
-
-
-- [Module 3: LLM-Assisted SQL](Module03/README.md),
-  [Reflection 3](Reflections/ref03.md)
-- [Module 4: Database Integrity, Triggers and Access Control](Module04/README.md),
-  [Reflection 4](Reflections/ref04.md)
-
-## Miscellanious
-
-- [Hardware in my/our possession](Hardware/README.md)
+## Tools
+- Zed
+- Python
+- SQLite
+- DuckDB
+- Git and GitHub
 
 
+## Project documentation
+
+[UGUISU](FinalProject/README.md)

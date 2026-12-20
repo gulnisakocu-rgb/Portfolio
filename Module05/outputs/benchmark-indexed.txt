@@ -1,0 +1,14 @@
+Run 1: Normalized=49.281 ms | Denormalized=42.240 ms
+Run 2: Normalized=48.407 ms | Denormalized=42.314 ms
+Run 3: Normalized=48.273 ms | Denormalized=45.712 ms
+
+MODULE 05 — ROUND 4 BENCHMARK
+
+Normalized median:   48.407 ms
+Denormalized median: 42.314 ms
+
+Speed ratio (A/B):   1.14x
+
+Result rows:         350
+Data consistency:    PASS
+

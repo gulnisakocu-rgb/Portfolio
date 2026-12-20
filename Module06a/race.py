@@ -39,7 +39,7 @@ for name, query in [
     ("Dashboard", DASHBOARD),
     ("Monthly", MONTHLY)
 ]:
-    sqlite_query = query.format(src="report_history")
+    sqlite_query = query.format(src="report_history").replace("strftime(done_on, '%Y-%m')", "strftime('%Y-%m', done_on)")
     duck_query = query.format(
         src=f"read_parquet('{pq}')"
     )
@@ -50,8 +50,8 @@ for name, query in [
     def run_duckdb():
         return duck.execute(duck_query).fetchall()
 
-    run_sqlite()
-    run_duckdb()
+    assert sorted(run_sqlite()) == sorted(run_duckdb()), "Results differ"
+    print("Result equality: PASS")
 
     sqlite_times = []
     duck_times = []

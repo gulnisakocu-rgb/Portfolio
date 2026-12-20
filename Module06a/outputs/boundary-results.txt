@@ -1,0 +1,9 @@
+
+MODULE 06a — TASK 5
+Operations: 1000
+SQLite inserts: 0.86 ms
+DuckDB inserts: 190.21 ms
+SQLite lookups: 0.98 ms
+DuckDB lookups: 112.72 ms
+Insert ratio: 220.52 x
+Lookup ratio: 114.75 x

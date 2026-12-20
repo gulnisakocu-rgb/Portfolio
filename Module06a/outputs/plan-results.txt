@@ -1,0 +1,25 @@
+MODULE 06a — TASK 4
+DUCKDB EXPLAIN ANALYZE
+╭─ Summary ───────────╮
+│ Total Time: 0.0085s │
+│ Data Read: 185.6 kB │
+╰─────────────────────╯
+╭─ Hash Group By ──────────────────────────────────────────────────────────────────╮
+│ Groups: #0, #1, #2                                                               │
+│ Aggregates: sum(#3)                                                              │
+│ 350 rows                                                                  30.0ms │
+╰─────────────────────────────────────────┒┎───────────────────────────────────────╯
+╭─ Projection ────────────────────────────┚┖───────────────────────────────────────╮
+│ Projections: machine_id, site, technician, part_price                            │
+│ 2,000,000 rows                                                               0µs │
+╰─────────────────────────────────────────┒┎───────────────────────────────────────╯
+╭─ Table Scan ────────────────────────────┚┖───────────────────────────────────────╮
+│ Function: READ_PARQUET                                                           │
+│ Projections: machine_id, site, technician, part_price                            │
+│ Total Files Read: 1                                                              │
+│ Filename(s):                                                                     │
+│ /Users/ozkanguner/Documents/databases/Portfolio/Module06a/report_history.parquet │
+│ Row Groups Scanned: 17 / 17                                                      │
+│ 2,000,000 rows                                                            10.0ms │
+╰──────────────────────────────────────────────────────────────────────────────────╯
+

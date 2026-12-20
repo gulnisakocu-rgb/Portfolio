@@ -21,3 +21,15 @@ for analytical datasets.
 
 The compressed file contains the same data while requiring
 less storage space.
+
+
+## Verified experimental evidence
+
+
+- [Corrected race](outputs/race-verified.txt)
+- [Query plan](outputs/plan-results.txt)
+- [Boundary test](outputs/boundary-results.txt)
+
+The original boundary test uses different transaction
+behavior for inserts. Its results describe this test
+configuration, not a fully controlled engine comparison.
