@@ -40,23 +40,22 @@ UGUISU is a collaborative final project developed by our team.
 
 
 
-## My Individual Contribution
+## Individual Contribution — Dashboard Design
 
-### Gülnisa Koçu — Dashboard Design
+My individual contribution to UGUISU was the collaborative design of the satellite monitoring dashboard together with Mohammed.
 
-My main contribution to the UGUISU project was the
-design of the interactive satellite monitoring dashboard.
+Our dashboard connects technical satellite telemetry with a user-oriented visual interface. The design focuses on presenting solar panel measurements and abnormal readings in an accessible form.
 
-I collaborated with Mohammed Ajak on the dashboard
-design, focusing on how satellite telemetry and
-anomaly information could be presented to users.
+This work connects database engineering with data visualization and supports the interpretation of satellite performance.
 
-The dashboard provides an interface for monitoring
-solar panel performance and exploring abnormal
-satellite behaviour.
+The database implementation, data preparation, anomaly detection and dashboard form part of our shared seven-member project.
 
-This contribution was part of our collaborative
-seven-member final project.
+### Evidence
+
+- [Live UGUISU Dashboard](https://uguisu-dashboard.muhammadajak27.workers.dev)
+- [Project Poster](Documents/UGUISU-Poster.pdf)
+- [Project Presentation](Documents/UGUISU-Presentation.pdf)
+- [Shared Technical Documentation](TeamProject/README.md)
 
 ## Technical Verification
 
@@ -64,3 +63,32 @@ seven-member final project.
 - [SQL implementation](TeamProject/database/)
 - [Python scripts](TeamProject/scripts/)
 - [Project tests](TeamProject/tests/)
+
+
+## Challenges, Limitations and Future Improvements
+
+### Technical Challenges
+
+- Presenting complex satellite telemetry clearly.
+- Connecting database results with dashboard visualization.
+- Distinguishing normal readings from detected anomalies.
+- Maintaining consistency between source data and exported dashboard data.
+
+### Limitations
+
+- Anomaly detection depends on the available measurements and defined detection rules.
+- A detected anomaly does not independently establish its physical cause.
+- The project uses historical satellite measurements rather than a verified real-time satellite connection.
+
+### Future Improvements
+
+- Introduce automated data refresh mechanisms.
+- Add configurable anomaly thresholds.
+- Expand the dashboard with additional filtering options.
+- Evaluate real-time telemetry integration.
+- Conduct usability testing with potential dashboard users.
+
+
+## Final Project Reflection
+
+[Read my reflection](../Reflections/ref07.md)

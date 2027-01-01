@@ -17,3 +17,5 @@ As a reminder, we expect the following in a reflection:
   - Who helped you, gave feedback, was it valuable?
   - Who did you help, gave feedback to?
   - Did you present, implement, made a PR, or fix something that was crucial for the class in itself?
+
+[Reflection 07 — Final Project](ref07.md)
