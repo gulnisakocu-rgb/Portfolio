@@ -58,3 +58,9 @@ satellite behaviour.
 This contribution was part of our collaborative
 seven-member final project.
 
+## Technical Verification
+
+- [SQL test results](sql-test-results.txt)
+- [SQL implementation](TeamProject/database/)
+- [Python scripts](TeamProject/scripts/)
+- [Project tests](TeamProject/tests/)

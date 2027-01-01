@@ -16,9 +16,9 @@ The normalized database required updating only one row when changing a machine l
 
 The normalized tables occupied 3,992 KB, compared with 10,832 KB for the denormalized reporting table.
 
-The initial benchmark measured 68.572 ms for the normalized query and 60.460 ms for the denormalized query.
+The repeated indexed benchmark measured 48.407 ms for the normalized query and 42.314 ms for the denormalized query.
 
-After removing the reporting index, the measured times were 63.621 ms and 47.297 ms respectively.
+After removing the reporting index, the measured times were 49.838 ms and 36.612 ms respectively.
 
 ## Challenges and Problem Solving
 

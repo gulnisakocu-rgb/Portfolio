@@ -21,3 +21,13 @@ comparing the performance of both database engines.
 - [Decision memo](../Module06a/decision-memo.md)
 
 Personal feedback remains to be confirmed.
+
+## Experimental Observations
+
+The corrected monthly benchmark measured 1415.94 ms in SQLite and 20.29 ms in DuckDB.
+
+The results demonstrate why analytical reporting and transactional workloads should be evaluated separately.
+
+The insert comparison also shows why transaction settings must be considered when interpreting benchmark results.
+
+[Measured results](../Module06a/outputs/race-verified.txt)

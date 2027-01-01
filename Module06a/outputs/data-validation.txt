@@ -1,0 +1,10 @@
+MODULE 06a - DATA VALIDATION
+SQLite table: report_history
+SQLite rows: 2000000
+Parquet rows: 2000000
+SQLite total: 21000000.0
+Parquet total: 21000000.0
+SQLite file size: 112648192 bytes
+Parquet file size: 2401903 bytes
+Count and total check: PASS
+ZSTD file size: 1410910 bytes

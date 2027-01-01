@@ -4,7 +4,7 @@ The SQLite database contains all three sessions and all five panels. The dashboa
 
 ## Rebuild
 
-The source workbook is `data/UGUISU.xlsx` in the repository. Install uv and use Python with SQLite 3.37 or newer. From `FinalProject`, run these commands using a fresh `rebuild` directory.
+The source workbook is `data/UGUISU.xlsx` in the repository. Install uv and use Python with SQLite 3.37 or newer. From `FinalProject/TeamProject`, run these commands using a fresh `rebuild` directory.
 
 ```sh
 mkdir rebuild
@@ -29,7 +29,7 @@ Excel rows 1103–1112 on 10 April have no timestamp. Across the accepted readin
 
 ## Dashboard files
 
-Dashboard consumers should load the CSVs from `FinalProject/dashboard_data/`. The checked-in SQLite database and normalized measurements live in `FinalProject/database/`.
+Dashboard consumers should load the CSVs from `FinalProject/TeamProject/dashboard_data/`. The checked-in SQLite database and normalized measurements live in `FinalProject/TeamProject/database/`.
 
 | File | Rows | Purpose |
 |---|---:|---|
@@ -41,7 +41,7 @@ The three status values are `flagged`, `conditions_not_met`, and `not_evaluable`
 
 ## Validation results
 
-Run the SQL checks from the repository root with `python FinalProject/tests/test_sql.py`.
+Run the SQL checks from the repository root with `python FinalProject/TeamProject/tests/test_sql.py`.
 
 | Session | Type 2 readings across all panels | Consecutive groups |
 |---|---:|---:|

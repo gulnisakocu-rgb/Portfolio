@@ -4,13 +4,13 @@
 
 I recommend keeping SQLite as the operational database while moving historical reporting data to Parquet files for analysis with DuckDB.
 
-Our benchmark showed that DuckDB completed the dashboard query in 15.08 ms compared with 2026.65 ms in SQLite, making it approximately 134.38 times faster.
+Our benchmark showed that DuckDB completed the dashboard query in 7.43 ms compared with 1282.48 ms in SQLite, making it approximately 172.66 times faster.
 
-For monthly reporting, DuckDB required 40.61 ms compared with 1786.77 ms in SQLite, achieving a 43.99-fold speed improvement.
+For monthly reporting, DuckDB required 20.29 ms compared with 1415.94 ms in SQLite, achieving a 69.78-fold speed improvement.
 
 The Parquet file contains 2,000,000 records, occupies approximately 2.4 MB, and passed our row-count and total-cost consistency checks.
 
-However, SQLite performed significantly better for individual operations, completing 1,000 inserts in 0.97 ms compared with 213.52 ms in DuckDB.
+However, SQLite performed significantly better for individual operations, completing 1,000 inserts in 0.86 ms compared with 190.21 ms in DuckDB.
 
 Therefore, individual inserts, updates, and point lookups should remain in SQLite.
 

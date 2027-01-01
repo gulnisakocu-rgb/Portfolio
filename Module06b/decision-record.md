@@ -4,10 +4,10 @@
 
 | Workload | Engine | Why | Evidence | Cost accepted | Failure handling |
 |---|---|---|---|---|---|
-| Month-end report | Parquet + DuckDB | Efficient analytical scans | Module 6a: approximately 100x faster; 41.26% compression in the ZSTD comparison | Nightly export | Rebuild analytical copy from SQLite |
-| Sensor/job ingest | SQLite | ACID transactions, constraints and UPSERT | Module 4: idempotent UPSERT and constraint testing | Limited network concurrency | Recover from durable SQLite database |
+| Month-end report | Parquet + DuckDB | Efficient analytical scans | Module 6a: monthly median 1415.94 ms to 20.29 ms (69.78x); 41.26% compression in the ZSTD comparison | Nightly export | Rebuild analytical copy from SQLite |
+| Sensor/job ingest | SQLite | ACID transactions, constraints and UPSERT | Module 4: CSV ingestion returned 3 rows on both runs; constraint testing | Limited network concurrency | Recover from durable SQLite database |
 | Vendor metadata | SQLite JSON | Flexible attributes with relational storage | JSON benchmark: indexed SEARCH versus unindexed SCAN | Expression-specific indexes | Validate JSON and maintain indexes |
-| Dashboard sessions | SQLite | Transactional key-value lookups and SQL querying | See outputs/kv-results.txt for measured timings | More structure than shelve | Recreate expired sessions |
+| Dashboard sessions | SQLite | Transactional key-value lookups and SQL querying | Shelve set/get: 0.891/0.069 s; SQLite: 0.022/0.097 s | More structure than shelve | Recreate expired sessions |
 | Concurrent network users | PostgreSQL | Centralized access and concurrency control | Shared server: machine counter observed at 23 | Network dependency and server administration | Restore connectivity and reconnect clients |
 
 ## If Kortmann Could Use Only One Engine

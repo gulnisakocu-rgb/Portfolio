@@ -38,3 +38,16 @@ Our Task Pod consists of four members:
 - [Habiba Aladdin Darwish](https://github.com/Habiba-AladdinDarwish/Darwish_Databases_C2026)
 
 The portfolios document our respective work and learning progress.
+
+## Benchmark Summary
+
+| Configuration | Normalized | Denormalized | Speedup |
+|---|---:|---:|---:|
+| Indexed | 48.407 ms | 42.314 ms | 1.14x |
+| Without reporting index | 49.838 ms | 36.612 ms | 1.36x |
+
+Both repeated benchmarks returned 350 result rows and passed the data consistency check.
+
+Updating a machine location affected 1 normalized row versus 4,000 denormalized rows.
+
+See [storage and update evidence](outputs/round5-results.txt).

@@ -22,3 +22,9 @@ Module03_Task1.zip
 # Module 6b generated databases
 Module06b/sessions*
 Module06b/polyglot.db
+
+# Generated local files
+
+**/.DS_Store
+**/__pycache__/
+/Module06b/sessions*

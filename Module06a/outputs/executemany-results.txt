@@ -1,0 +1,5 @@
+MODULE 06a - BATCH INSERT BENCHMARK
+1000 rows, executemany, explicit transaction
+In-memory databases, 3 runs, alternating order
+SQLite: median=0.404 ms; range=0.394-0.425 ms
+DuckDB: median=57.717 ms; range=56.011-62.284 ms

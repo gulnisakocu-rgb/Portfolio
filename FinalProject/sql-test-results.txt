@@ -1,0 +1,14 @@
+test_dashboard_exports_cover_all_panels (__main__.ProjectDataTests.test_dashboard_exports_cover_all_panels) ... ok
+test_loader_is_idempotent (__main__.ProjectDataTests.test_loader_is_idempotent) ... ok
+test_published_results (__main__.ProjectDataTests.test_published_results) ... ok
+test_duplicate_measurement_key (__main__.SqlRuleTests.test_duplicate_measurement_key) ... ok
+test_invalid_panel (__main__.SqlRuleTests.test_invalid_panel) ... ok
+test_type2_boundaries (__main__.SqlRuleTests.test_type2_boundaries) ... ok
+test_unknown_session (__main__.SqlRuleTests.test_unknown_session) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.443s
+
+OK
+
+Exit code: 0

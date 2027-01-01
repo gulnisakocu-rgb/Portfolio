@@ -81,3 +81,14 @@ Our Task Pod consists of four members:
 - [Habiba Aladdin Darwish](https://github.com/Habiba-AladdinDarwish/Darwish_Databases_C2026)
 
 The portfolios document our respective work and learning progress.
+
+## Local and Remote Database Trade-offs
+
+- Centralized access makes sharing a database easier.
+- Network connections, credentials and server administration introduce additional complexity.
+- Server unavailability can interrupt all connected clients.
+- The local SQLite fallback demonstrated a write lock, followed by a successful retry and a final counter of 2.
+
+[Local concurrency evidence](outputs/concurrency-results.txt)
+
+The server failure scenario is a theoretical trade-off, not a separately verified outage experiment.

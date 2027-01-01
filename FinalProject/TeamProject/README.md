@@ -33,12 +33,12 @@ The importer checks for repeated combinations of session date, panel ID, and ela
 Use the workbook in the repository and run this command from the repository root:
 
 ```bash
-uv run --script FinalProject/scripts/ingest.py FinalProject/data/UGUISU.xlsx --output cleaned_uguisu.csv
+uv run --script FinalProject/TeamProject/scripts/ingest.py FinalProject/TeamProject/data/UGUISU.xlsx --output cleaned_uguisu.csv
 ```
 To check one session in detail, run its data check from the repository root, for example for 10 April 2021:
 
 ```bash
-uv run --with pandas --with openpyxl python FinalProject/tests/test_10apr2021.py
+uv run --with pandas --with openpyxl python FinalProject/TeamProject/tests/test_10apr2021.py
 ```
 
 <h2 align="center">◈ <code>02</code> / Task status and evidence</h2>
@@ -68,7 +68,7 @@ The 10 rows without a timestamp are Excel rows 1103–1112, at the end of the sh
 Load the generated CSV into SQLite from the repository root:
 
 ```bash
-uv run --no-project python FinalProject/scripts/load_sqlite.py cleaned_uguisu.csv --db uguisu.db
+uv run --no-project python FinalProject/TeamProject/scripts/load_sqlite.py cleaned_uguisu.csv --db uguisu.db
 ```
 
 The table below shows the first three `+Y` readings from 13 February 2021. The Type 2 query flagged the **5-second** reading. Both neighbours are five seconds away, all three voltages are between 2,000 and 3,000 mV, and the middle current is below 50 mA.
@@ -86,7 +86,7 @@ The query flagged 589 readings on 13 February and 598 on 10 April for the `+Y` p
 Use the [CSV exporter](scripts/export_anomalies.py) to save the `+Y` results for the February and April sessions:
 
 ```bash
-uv run --no-project python FinalProject/scripts/export_anomalies.py --db uguisu.db --session 2021-02-13 --session 2021-04-10 --output anomaly_results.csv
+uv run --no-project python FinalProject/TeamProject/scripts/export_anomalies.py --db uguisu.db --session 2021-02-13 --session 2021-04-10 --output anomaly_results.csv
 ```
 
 The export contains 1,187 flagged measurements. Each row includes the session date, panel ID, elapsed time in seconds, voltage in mV, and current in mA.
@@ -102,5 +102,5 @@ Read the three dashboard CSVs from [dashboard_data/](dashboard_data/). They cove
 Run the SQL checks from the repository root:
 
 ```sh
-python FinalProject/tests/test_sql.py
+python FinalProject/TeamProject/tests/test_sql.py
 ```
