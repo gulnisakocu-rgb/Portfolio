@@ -1,8 +1,43 @@
-What have you learned about databases and SQL so far, just by playing? (Answer from the game alone — no looking things up.)
-- Writing simple queries and reach to the required datas using different tables. 
-Which SQL commands and patterns did you actually use (SELECT, WHERE, ORDER BY, joins, aggregate functions, …)?
-- Select, from, where, like, order by, insert into, update
-In your own words — after playing — what is a table, a row, a column, and a query?
-- Table stores all the data we need, row contains one specific object, column categorises the information which has an exact type, and query helps us to locate what we are searching for. 
-What surprised you? What is still confusing?
-- Changing the job of a character in the game with only queires is interesting and using the multiple tables is still a bit confusing to me.
+# SQL Island — Learning Experience
+
+## 1. What Have I Learned About Databases and SQL?
+
+By playing SQL Island, I learned how to write simple SQL queries and retrieve specific information from different database tables.
+
+The game introduced me to the practical use of SQL in an interactive environment.
+
+## 2. SQL Commands Used
+
+| SQL Command | Purpose |
+|---|---|
+| SELECT | Retrieve information |
+| FROM | Specify the source table |
+| WHERE | Filter records |
+| LIKE | Search for matching patterns |
+| ORDER BY | Sort query results |
+| INSERT INTO | Add new records |
+| UPDATE | Modify existing records |
+
+## 3. Understanding Database Concepts
+
+- **Table:** An organized collection of related data.
+- **Row:** An individual record representing a specific object or entity.
+- **Column:** An attribute describing a particular characteristic of a record.
+- **Query:** An instruction used to retrieve or manipulate data.
+
+## 4. What Surprised Me?
+
+I found it particularly interesting that I could change a character's occupation in the game using SQL queries.
+
+This demonstrated that SQL can be used not only to retrieve information but also to modify existing data.
+
+## 5. What Was Still Challenging?
+
+At this stage of the course, working with multiple tables was still confusing to me.
+
+Understanding how information is distributed across different tables was an area I needed to explore further.
+
+## Related Coursework
+
+- [Module 01](README.md)
+- [Module 01 Reflection](../Reflections/ref01.md)
