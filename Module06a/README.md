@@ -72,3 +72,12 @@ The insert tests use different transaction behavior and therefore do not establi
 
 - [SQLite and Parquet validation](outputs/data-validation.txt)
 - [Batch insert benchmark](outputs/executemany-results.txt)
+
+
+## Visual Evidence
+
+Visualizations based on documented experimental results.
+
+![SQLite vs. DuckDB](pictures/analytical-performance.svg)
+
+![Operational Workload Comparison](pictures/operational-performance.svg)

@@ -73,3 +73,10 @@ Our Task Pod consists of four members:
 - [Habiba Aladdin Darwish](https://github.com/Habiba-AladdinDarwish/Darwish_Databases_C2026)
 
 The portfolios document our respective work and learning progress.
+
+
+## Visual Evidence
+
+Visualizations based on documented experimental results.
+
+![Index Performance Comparison](pictures/index-performance.svg)

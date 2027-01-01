@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330">
+<rect width="1000" height="330" rx="16" fill="#ffffff"/>
+<rect width="1000" height="8" fill="#2563eb"/>
+<text x="35" y="52" font-family="Arial" font-size="27" font-weight="bold" fill="#0f172a">Trigger Performance Comparison</text>
+<text x="35" y="82" font-family="Arial" font-size="15" fill="#64748b">10,000 records — execution time</text>
+<text x="35" y="134" font-family="Arial" font-size="18" fill="#334155">Without triggers</text>
+<rect x="310" y="110" width="540" height="38" rx="6" fill="#f1f5f9"/>
+<rect x="310" y="110" width="215.42" height="38" rx="3" fill="#2563eb"/>
+<text x="865" y="135" font-family="Arial" font-size="17" font-weight="bold" fill="#0f172a">10.539 ms</text>
+<text x="35" y="204" font-family="Arial" font-size="18" fill="#334155">With triggers</text>
+<rect x="310" y="180" width="540" height="38" rx="6" fill="#f1f5f9"/>
+<rect x="310" y="180" width="540.00" height="38" rx="3" fill="#d97706"/>
+<text x="865" y="205" font-family="Arial" font-size="17" font-weight="bold" fill="#0f172a">26.418 ms</text>
+<text x="35" y="305" font-family="Arial" font-size="13" fill="#64748b">Source: outputs/task3-benchmark.txt</text>
+</svg>

@@ -51,3 +51,14 @@ Both repeated benchmarks returned 350 result rows and passed the data consistenc
 Updating a machine location affected 1 normalized row versus 4,000 denormalized rows.
 
 See [storage and update evidence](outputs/round5-results.txt).
+
+
+## Visual Evidence
+
+Visualizations based on documented experimental results.
+
+![Normalization vs. Denormalization](pictures/normalization-performance.svg)
+
+![Storage Requirements](pictures/storage-comparison.svg)
+
+![Update Cost Comparison](pictures/update-cost.svg)

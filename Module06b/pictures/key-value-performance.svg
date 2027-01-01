@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470">
+<rect width="1000" height="470" rx="16" fill="#ffffff"/>
+<rect width="1000" height="8" fill="#2563eb"/>
+<text x="35" y="52" font-family="Arial" font-size="27" font-weight="bold" fill="#0f172a">SQLite vs. Shelve</text>
+<text x="35" y="82" font-family="Arial" font-size="15" fill="#64748b">Key-value benchmark - different write batching</text>
+<text x="35" y="134" font-family="Arial" font-size="18" fill="#334155">Shelve / Set</text>
+<rect x="310" y="110" width="540" height="38" rx="6" fill="#f1f5f9"/>
+<rect x="310" y="110" width="540.00" height="38" rx="3" fill="#d97706"/>
+<text x="865" y="135" font-family="Arial" font-size="17" font-weight="bold" fill="#0f172a">0.891 s</text>
+<text x="35" y="204" font-family="Arial" font-size="18" fill="#334155">SQLite / Set</text>
+<rect x="310" y="180" width="540" height="38" rx="6" fill="#f1f5f9"/>
+<rect x="310" y="180" width="13.33" height="38" rx="3" fill="#2563eb"/>
+<text x="865" y="205" font-family="Arial" font-size="17" font-weight="bold" fill="#0f172a">0.022 s</text>
+<text x="35" y="274" font-family="Arial" font-size="18" fill="#334155">Shelve / Get</text>
+<rect x="310" y="250" width="540" height="38" rx="6" fill="#f1f5f9"/>
+<rect x="310" y="250" width="41.82" height="38" rx="3" fill="#d97706"/>
+<text x="865" y="275" font-family="Arial" font-size="17" font-weight="bold" fill="#0f172a">0.069 s</text>
+<text x="35" y="344" font-family="Arial" font-size="18" fill="#334155">SQLite / Get</text>
+<rect x="310" y="320" width="540" height="38" rx="6" fill="#f1f5f9"/>
+<rect x="310" y="320" width="58.79" height="38" rx="3" fill="#2563eb"/>
+<text x="865" y="345" font-family="Arial" font-size="17" font-weight="bold" fill="#0f172a">0.097 s</text>
+<text x="35" y="445" font-family="Arial" font-size="13" fill="#64748b">Source: outputs/kv-results.txt</text>
+</svg>

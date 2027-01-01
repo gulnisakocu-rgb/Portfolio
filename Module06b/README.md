@@ -92,3 +92,10 @@ The portfolios document our respective work and learning progress.
 [Local concurrency evidence](outputs/concurrency-results.txt)
 
 The server failure scenario is a theoretical trade-off, not a separately verified outage experiment.
+
+
+## Visual Evidence
+
+Visualizations based on documented experimental results.
+
+![SQLite vs. Shelve](pictures/key-value-performance.svg)

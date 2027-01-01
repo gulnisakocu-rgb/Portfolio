@@ -92,3 +92,10 @@ The database implementation, data preparation, anomaly detection and dashboard f
 ## Final Project Reflection
 
 [Read my reflection](../Reflections/ref07.md)
+
+
+## Visual Evidence
+
+Visualizations based on documented experimental results.
+
+![UGUISU - Detected Type 2 Anomalies](pictures/anomaly-distribution.svg)
