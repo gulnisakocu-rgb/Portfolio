@@ -17,3 +17,22 @@
 
 Project poster, presentation and individual contributions
 are to be documented from the original project materials.
+
+## Project Team
+
+- Gülnisa Koçu
+- Asmin Metin
+- Asım Arman Erdogan
+- Habiba
+- Mohammed
+- Yara
+- Ubaid
+
+## Shared Project Documentation
+
+UGUISU is a collaborative final project developed by our team.
+
+- [Shared project files](./TeamProject/)
+- [Original project repository](https://github.com/asimarmanerdogan-crypto/Databases2026/tree/main/FinalProject)
+- [Live UGUISU Dashboard](https://uguisu-dashboard.muhammadajak27.workers.dev)
+
