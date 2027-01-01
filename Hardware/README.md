@@ -8,7 +8,7 @@ This is the hardware, I/we took out.
 - 1x large breadboard, 1x medium size breadboard (watch https://youtu.be/yXirMBP3x4U for documentation)
 -  ...
 
-![A picture showing all parts taken out this day.](/images/img01.jpg "A picture showing all parts taken out this day.]")
+Hardware photograph: not documented here.
 
 ## Connectivity Classification Table
 
