@@ -21,9 +21,9 @@ are to be documented from the original project materials.
 ## Project Team
 
 - Gülnisa Koçu
-- Asmin Metin
-- Asım Arman Erdogan
-- Habiba
+- [Asmin Metin](https://github.com/asminmetin/databases-portfolio)
+- [Asım Arman Erdoğan](https://github.com/asimarmanerdogan-crypto/Databases2026)
+- [Habiba Aladdin Darwish](https://github.com/Habiba-AladdinDarwish/Darwish_Databases_C2026)
 - Mohammed
 - Yara
 - Ubaid

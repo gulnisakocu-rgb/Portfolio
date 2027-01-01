@@ -70,3 +70,14 @@ Therefore, the pod discussion was not completed.
 ## Reflection
 
 [Reflection 02](../Reflections/ref02.md)
+
+## Task Pod and Collaboration
+
+Our Task Pod consists of four members:
+
+- [Gülnisa Koçu](https://github.com/gulnisakocu-rgb/Portfolio)
+- [Asmin Metin](https://github.com/asminmetin/databases-portfolio)
+- [Asım Arman Erdoğan](https://github.com/asimarmanerdogan-crypto/Databases2026)
+- [Habiba Aladdin Darwish](https://github.com/Habiba-AladdinDarwish/Darwish_Databases_C2026)
+
+The portfolios document our respective work and learning progress.

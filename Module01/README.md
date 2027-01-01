@@ -36,5 +36,13 @@ Cloud cost: At about 1.9 GB per year, this dataset fits on any shop-floor PC; in
 
 http://127.0.0.1:8001/telemetry/readings?machine__exact=cnc-02&_sort_desc=vib_rms
 
+## Task Pod and Collaboration
 
+Our Task Pod consists of four members:
 
+- [Gülnisa Koçu](https://github.com/gulnisakocu-rgb/Portfolio)
+- [Asmin Metin](https://github.com/asminmetin/databases-portfolio)
+- [Asım Arman Erdoğan](https://github.com/asimarmanerdogan-crypto/Databases2026)
+- [Habiba Aladdin Darwish](https://github.com/Habiba-AladdinDarwish/Darwish_Databases_C2026)
+
+The portfolios document our respective work and learning progress.
